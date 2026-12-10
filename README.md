@@ -6,7 +6,7 @@ LMB-intéragir avec les menus
 
 ## Concept
 
-![alt text](image.jpg)
+![Mon concept de jeu](concept.jpg)
 
 
 ## Crédits
