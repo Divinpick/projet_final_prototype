@@ -4,11 +4,6 @@ Espace-Sauter
 E-intéragir
 LMB-intéragir avec les menus
 
-## Concept
-
-![Mon concept de jeu](concept.jpg)
-
-
 ## Crédits
 Synty Studio
 Fantasy Skybox
